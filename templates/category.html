@@ -1,0 +1,12 @@
+{% extends 'base.html'  %}
+
+
+{% block content   %}
+
+{{category.category_name}}
+{% for i  in products  %}
+    <h1>{{i.product}}</h1>
+    <img src="{{i.image.url}}" alt="">
+{% endfor  %}
+
+{%  endblock   %}
