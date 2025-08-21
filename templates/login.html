@@ -1,8 +1,40 @@
-<form method="post">
-    {% csrf_token  %}
+<!-- <form method="post">
+    
     {{forms.as_p}}
 
     <input type="submit" value="Login">
-</form>
+</form> -->
 
 
+
+{% load static  %}
+<!DOCTYPE html>
+<!-- Coding By CodingNepal - www.codingnepalweb.com -->
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glassmorphism Login Form | CodingNepal</title>
+  <link rel="stylesheet" href="{%static 'css/style.css' %}">
+</head>
+<body>
+  <div class="wrapper">
+    <form method="post">
+        {% csrf_token  %}
+      <h2>Login</h2>
+        <div class="input-field">
+        <input type="text" name="username" required>
+        <label>Enter your email</label>
+      </div>
+      <div class="input-field">
+        <input type="password" name="password" required>
+        <label>Enter your password</label>
+      </div>
+   
+      <button type="submit">Log In</button>
+
+      </div>
+    </form>
+  </div>
+</body>
+</html>
